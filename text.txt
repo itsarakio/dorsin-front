@@ -1,0 +1,7 @@
+* {
+  font-family: 'vazirmatn';
+  user-select: none; /* Prevent selection on all elements */  
+  -moz-user-select: none;   
+  -webkit-user-select: none;   
+  -ms-user-select: none;   
+}

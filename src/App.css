@@ -1,0 +1,133 @@
+* {
+  font-family: 'vazirmatn';
+  user-select: none; /* Prevent selection on all elements */  
+  -moz-user-select: none;   
+  -webkit-user-select: none;   
+  -ms-user-select: none;   
+}
+
+
+
+
+@layer base {
+    @font-face {
+      font-family: 'vazirmatn';
+      font-style: normal;
+      font-weight: 100;
+      font-display: swap;
+      src: url(./fonts/Vazirmatn-Thin.woff2) format('woff2');
+    }
+    @font-face {
+      font-family: 'vazirmatn';
+      font-style: normal;
+      font-weight: 200;
+      font-display: swap;
+      src: url(./fonts/Vazirmatn-ExtraLight.woff2) format('woff2');
+    }
+    @font-face {
+      font-family: 'vazirmatn';
+      font-style: normal;
+      font-weight: 300;
+      font-display: swap;
+      src: url(./fonts/Vazirmatn-Light.woff2) format('woff2');
+    }
+    @font-face {
+      font-family: 'vazirmatn';
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url(./fonts/Vazirmatn-Regular.woff2) format('woff2');
+    }
+    @font-face {
+      font-family: 'vazirmatn';
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+      src: url(./fonts/Vazirmatn-Medium.woff2) format('woff2');
+    }
+    @font-face {
+      font-family: 'vazirmatn';
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+      src: url(./fonts/Vazirmatn-SemiBold.woff2) format('woff2');
+    }
+    @font-face {
+      font-family: 'vazirmatn';
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+      src: url(./fonts/Vazirmatn-Bold.woff2) format('woff2');
+    }
+    @font-face {
+      font-family: 'vazirmatn';
+      font-style: normal;
+      font-weight: 800;
+      font-display: swap;
+      src: url(./fonts/Vazirmatn-ExtraBold.woff2) format('woff2');
+    }
+    @font-face {
+      font-family: 'vazirmatn';
+      font-style: normal;
+      font-weight: 900;
+      font-display: swap;
+      src: url(./fonts/Vazirmatn-Black.woff2) format('woff2');
+    }
+  }
+  
+  .embla__slider__cat{
+    flex : 0 0 30%;
+  }
+  .embla__slide__prodcut__cat{
+    flex : 0 0 31%;
+  }
+  
+  .embla__slider__title{
+    flex : 0 0 100%;
+  }
+  
+  @media only screen and (min-width: 480px) {
+    
+  }
+  @media only screen and (min-width: 640px) {
+    .embla__slider__cat {
+      flex : 0 0 23%;
+    }
+    .embla__slide__prodcut__cat{
+      flex: 0 0 23%;
+    }
+  }
+  @media only screen and (min-width: 768px) {
+    .embla__slide__prodcut__cat{
+      flex: 0 0 23%;
+    }
+  }
+  @media only screen and (min-width: 1024px) {
+    .embla__slider__cat {
+      flex : 0 0 19%;
+    }
+    .embla__slide__prodcut__cat{
+      flex: 0 0 19%;
+    }
+  
+  }
+  @media only screen and (min-width: 1536px) {
+    .embla__slider__cat {
+      flex : 0 0 14%;
+    }
+    .embla__slide__prodcut__cat{
+      flex: 0 0 16%;
+    }
+  
+  }
+  
+  
+  @layer base {
+    input[type='number']::-webkit-outer-spin-button,
+    input[type='number']::-webkit-inner-spin-button,
+    input[type='number'] {
+      -webkit-appearance: none;
+      margin: 0;
+      -moz-appearance: textfield !important;
+    }
+  }

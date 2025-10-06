@@ -1,0 +1,35 @@
+<scripts>
+(() => ({
+    desc : "متن تستی",
+    highlights: ["انتخاب آب خالص و پایدار" , "sdsdds"],
+    highlights2 : ["نکته ذوم"],
+    categories : [{
+        icon : "😍",
+        title : "عنوان",
+        items : ["آیتم اول" , "آیتم دونم"]
+    }, {
+        icon : "😍",
+        title : " 2 2 عنوان",
+        items : ["آیتم شسیشس" , "آیتم یشسیشس"]
+    }],
+    steps : [
+    {title : "مرحله ائل", description : "توضیحات مرحله اول"},
+    {title : "مرحله دوم", description : "توضیحات مرحله دوم"},
+    {title : "مرحله سوم", description : "توضیحات مرحله سوم"},
+    {title : "مرحله چهارم", description : "توضیحات مرحله چهارم"}
+    ],
+    imgData1 : ["عنوان عکس" , "https://cdn.pixabay.com/photo/2014/06/03/19/38/board-361516_640.jpg"]
+}))()
+</scripts>
+
+مراحل تولید
+<MySteps steps={steps} />
+
+عنوان بزرگ
+center
+<Desc desc={desc}/>
+<Highlight title="نکات برجسته فرمول" highlights={highlights} />
+
+
+مراحل تولید
+<MySteps steps={steps} />

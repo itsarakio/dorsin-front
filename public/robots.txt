@@ -1,0 +1,14 @@
+User-agent: *
+Disallow: /cart
+Disallow: /login
+Disallow: /register
+Disallow: /profile
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /success
+Disallow: /error
+Disallow: /contact
+
+Allow: /
+
+Sitemap: https://dorsinskin.ir/sitemap.xml
